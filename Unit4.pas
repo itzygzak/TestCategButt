@@ -9,6 +9,7 @@ uses
 type
   TForm4 = class(TForm)
     btn1: TButton;
+    btn2: TButton;
     mmo1: TMemo;
     procedure btn1Click(Sender: TObject);
   private
@@ -28,5 +29,11 @@ procedure TForm4.btn1Click(Sender: TObject);
 begin
 Close;
 end;
+
+procedure TForm4.btn2Click(Sender: TObject);
+begin
+Close;
+end;
+
 
 end.
